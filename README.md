@@ -1,3 +1,5 @@
+
+
 ## Brahmi Keyboard
 This project is an Android Input Method (Keyboard) for the Brahmi Script, to be used on modern Android devices capable of rendering Brahmi Unicode. <br>
 At the time of writing, this is the only Android Keyboard to enable writing in the Brahmi Script.
@@ -40,4 +42,4 @@ The Brahmi Script is the parent script of all Indic scripts and the extended Bra
 
 Licensed under Apache License Version 2
 
-This keyboard is based on rkkr's [Simple Keyboard](https://github.com/rkkr/simple-keyboard), which in turn is based on AOSP LatineIME Keyboard ([source code](https://android.googlesource.com/platform/packages/inputmethods/LatinIME)).
+This keyboard is based on rkkr's [Simple Keyboard](https://github.com/rkkr/simple-keyboard), which in turn is based on AOSP LatinIME Keyboard ([source code](https://android.googlesource.com/platform/packages/inputmethods/LatinIME)).
